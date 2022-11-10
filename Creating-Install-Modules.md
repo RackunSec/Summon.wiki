@@ -1,4 +1,3 @@
-# Install Modules
 Does your tool require a module? Welp, you can send the info/repo over to (RackunSec@gmail), OR, you could make one yourself! I planted an example install modules in the `files/examples/` folder that you can reference. Also, you can reference any other modules that may have similar steps to install as your application. 
 
 ## Install Modules Location
