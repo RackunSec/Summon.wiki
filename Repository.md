@@ -1,4 +1,3 @@
-# The Summon Repository
 Summon manages the application repository in a simple JSON file. This file has three locations: 
 * `/etc/demon/apps_repo/`
 * Within the Summon local repository (where you did `git clone ...`
