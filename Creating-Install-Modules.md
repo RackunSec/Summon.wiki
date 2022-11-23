@@ -1,4 +1,4 @@
-Does your tool require a module? Welp, you can send the info/repo over to (RackunSec@gmail), OR, you could make one yourself! I planted an example install modules in the `files/examples/` folder that you can reference. Also, you can reference any other modules that may have similar steps to install as your application. 
+Does your tool require a module? Welp, you can send the info/repo over to (RackunSec@gmail), OR, you could make one yourself! I planted an example install modules [here](files/examples/install_module.py) that you can reference. Also, you can reference any other modules that may have similar steps to install as your application. 
 
 ## Install Modules Location
 All installation modules are located in `./files/install_modules` and are simple Python files. 
@@ -7,7 +7,7 @@ All installation modules are located in `./files/install_modules` and are simple
 The installation methods for most applications come from the multiple classes that I built in `./classes` and I will list out the most frequently used ones below.
 
 ## Classes and Methods
-Why reinvent the wheel every time we write a new installation module?
+Why reinvent the wheel every time we write a new installation module? By default all of the Summon classes are instantiated in the template `install_module.py` file. Simply copy this file and work in your copy. If you do not require some of the classes, don;t remove them because they may be used for other operations, such as checking the installation status, etc. 
 ### File Operations
 * Downloading Files: `files.download_file(uri,path,clobber)` -- URI to file, Path to save to, Clobber is a Boolean
 * Unzip Files: `files.unzip_file(file,path)` -- File name to unzip, path to where it lives
