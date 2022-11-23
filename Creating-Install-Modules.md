@@ -15,7 +15,7 @@ Why reinvent the wheel every time we write a new installation module?
 ### Application Operations
 * Install via Apt: `apps.apt_install()`
 * Uninstall via Apt: `apps.apt_remove(app)`
-* Gem Install: `apps.ruby_gem_install(["gem1","gem2","etc"]) 
+* Gem Install: `apps.ruby_gem_install(["gem1","gem2","etc"])`
 * DPKG Install: `apps.dpkg_install(deb_file)` -- deb_file is the .deb package file.
 * Git Clone: `git_clone(uri,path,repo_dir)` -- URI to .git (requires `.git` extension), Path to clone to (requires trailing `/`), repo_dir is what the repository will be called. This method returns a Boolean for success.
 
