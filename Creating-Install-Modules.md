@@ -3,9 +3,6 @@ Does your tool require a module? Welp, you can send the info/repo over to (Racku
 ## Install Modules Location
 All installation modules are located in `./files/install_modules` and are simple Python files. 
 
-## Installation Methods
-The installation methods for most applications come from the multiple classes that I built in `./classes` and I will list out the most frequently used ones below.
-
 ## Classes and Methods
 Why reinvent the wheel every time we write a new installation module? By default all of the Summon classes are instantiated in the template `install_module.py` file. Simply copy this file and work in your copy. If you do not require some of the classes, don;t remove them because they may be used for other operations, such as checking the installation status, etc. 
 ### File Operations
@@ -28,3 +25,31 @@ Why reinvent the wheel every time we write a new installation module? By default
 
 ### Command Executions
 * Execute Command: `shell.run_cmd(["ls","-l"])`
+
+
+## Writing Your Code
+Place all of your installation code between the two down and up arrow lines:
+```python
+    def install(self):
+        ## Pre-install checks:
+        ## Pre-install checks:
+        if self.force: ## we are destroying all old artifacts:
+            self.uninstall()
+        ## Installation instructions go here:
+        ##vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+
+## CODE GOES HERE
+
+        ##^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        ## Done. Do not edit below.
+        return True
+```
+
+Once done, update this line to contain the location of your binary once installed. This line will be used to "check" if the installation process happened successfully or not and update your local Summon applications repository.
+```python
+self.install_path_check ="" ## This file will exist when the application is properly installed.
+```
+Finally, update the following array of file and folder locations to blow away if the user uses `--force` during an installation.
+```python
+self.badpaths=[] ## Destroy local repo (/redteam/(CATEGORY)/repo) and binary in $PATH.
+```
