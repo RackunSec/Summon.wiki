@@ -1,4 +1,4 @@
-Does your tool require a module? Welp, you can send the info/repo over to (RackunSec@gmail), OR, you could make one yourself! I planted an example install modules [here](/RackunSec/Summon/files/examples/install_module.py) that you can reference. Also, you can reference any other modules that may have similar steps to install as your application. 
+Does your tool require a module? Welp, you can send the info/repo over to (RackunSec@gmail), OR, you could make one yourself! I planted an example install modules [here](https://github.com/RackunSec/Summon/blob/main/files/examples/install_module.py) that you can reference. Also, you can reference any other modules that may have similar steps to install as your application. 
 
 ## Install Modules Location
 All installation modules are located in `./files/install_modules` and are simple Python files. 
