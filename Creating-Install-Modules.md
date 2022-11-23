@@ -19,7 +19,7 @@ Why reinvent the wheel every time we write a new installation module? By default
 ### Python Operations
 * PIP Install: `python.pip_install(app)` -- app short name (pip name)
 * PIP Uninstall: `python.pip_uninstall(app)` -- app short name (pip name)
-* PIP Install -r Requirements.txt: `python.pip_reqs(path)` -- path to the repository
+* PIP Install -r Requirements.txt: `python.pip_reqs(app,path)` -- application name, path to the repository
 * PIP Install .: `python.pip_install_dot(path)` -- path to the repository
 * Poetry Install: `python.poetry_install(path,app)` -- Path to the repo, app is just the application name
 
