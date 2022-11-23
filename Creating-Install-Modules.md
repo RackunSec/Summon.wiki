@@ -6,3 +6,25 @@ All installation modules are located in `./files/install_modules` and are simple
 ## Installation Methods
 The installation methods for most applications come from the multiple classes that I built in `./classes` and I will list out the most frequently used ones below.
 
+## Classes and Methods
+Why reinvent the wheel every time we write a new installation module?
+### File Operations
+* Downloading Files: `files.download_file(uri,path,clobber)` -- URI to file, Path to save to, Clobber is a Boolean
+* Unzip Files: `files.unzip_file(file,path)` -- File name to unzip, path to where it lives
+
+### Application Operations
+* Install via Apt: `apps.apt_install()`
+* Uninstall via Apt: `apps.apt_remove(app)`
+* Gem Install: `apps.ruby_gem_install(["gem1","gem2","etc"]) 
+* DPKG Install: `apps.dpkg_install(deb_file)` -- deb_file is the .deb package file.
+* Git Clone: `git_clone(uri,path,repo_dir)` -- URI to .git (requires `.git` extension), Path to clone to (requires trailing `/`), repo_dir is what the repository will be called. This method returns a Boolean for success.
+
+### Python Operations
+* PIP Install: `python.pip_install(app)` -- app short name (pip name)
+* PIP Uninstall: `python.pip_uninstall(app)` -- app short name (pip name)
+* PIP Install -r Requirements.txt: `python.pip_reqs(path)` -- path to the repository
+* PIP Install .: `python.pip_install_dot(path)` -- path to the repository
+* Poetry Install: `python.poetry_install(path,app)` -- Path to the repo, app is just the application name
+
+### Command Executions
+* Execute Command: `shell.run_cmd(["ls","-l"])`
